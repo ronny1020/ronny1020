@@ -4,16 +4,16 @@
   Front-end developer in Taipei 🇹🇼 — TypeScript, Vue &amp; React, and 3D in the browser.
 </p>
 
-<h3 align="center">☁️ Hello from Taipei — grey and overcast today, 14–27&nbsp;°C.</h3>
+<h3 align="center">☁️ Hello from Taipei — grey and overcast today, 16–28&nbsp;°C.</h3>
 
-<p align="center">🌅 6:21 AM · 🌇 5:03 PM · ☀️ 10&nbsp;h 42&nbsp;m of daylight, 1 minute shorter than yesterday<br>
-🌗 last quarter tonight · 🌊 the sea off Keelung is 23&nbsp;°C, waves up to 1.1&nbsp;m<br>
-🟡 peak US AQI 72, moderate</p>
+<p align="center">🌅 6:22 AM · 🌇 5:03 PM · ☀️ 10&nbsp;h 41&nbsp;m of daylight, 1 minute shorter than yesterday<br>
+🌗 last quarter tonight · 🌊 the sea off Keelung is 23&nbsp;°C, waves up to 1.0&nbsp;m<br>
+🟡 peak US AQI 76, moderate</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ronny1020/ronny1020/master/live-badge/dark.svg">
-    <img alt="Live: this profile rebuilds itself every day from the GitHub, npm, Stack Exchange and Open-Meteo APIs, last updated Dec 1, 2026, 2:27 PM GMT+8" src="https://raw.githubusercontent.com/ronny1020/ronny1020/master/live-badge/light.svg" height="24">
+    <img alt="Live: this profile rebuilds itself every day from the GitHub, npm, Stack Exchange and Open-Meteo APIs, last updated Dec 2, 2026, 9:35 PM GMT+8" src="https://raw.githubusercontent.com/ronny1020/ronny1020/master/live-badge/light.svg" height="24">
   </picture>
 </p>
 
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <sub><b>427,242</b> npm installs in the last year · <b>7</b> pull requests merged into projects with <b>146,733</b> stars between them · <b>58</b> Stack Overflow answers, <b>17</b> accepted, <b>881</b> reputation · <b>484</b> commits maintaining a community docs site · <b>48</b> stars on my own repositories · on GitHub since <b>2019</b></sub>
+  <sub><b>430,163</b> npm installs in the last year · <b>7</b> pull requests merged into projects with <b>146,798</b> stars between them · <b>58</b> Stack Overflow answers, <b>17</b> accepted, <b>881</b> reputation · <b>484</b> commits maintaining a community docs site · <b>48</b> stars on my own repositories · on GitHub since <b>2019</b></sub>
 </p>
 
 ## 🧑‍💻 About me
@@ -38,41 +38,40 @@
 - 📦 I publish small, focused npm packages and use them in my own work.
 - 💬 Issues and pull requests on any of my repositories are always welcome.
 
-🔨 Lately I'm mostly pushing to [**muster**](https://github.com/ronny1020/muster) — Run AI agent CLIs in tabs, each a real terminal with its own directory and git… <sub>7&nbsp;pushes in 14&nbsp;days</sub>
+🔨 Lately I'm mostly pushing to [**muster**](https://github.com/ronny1020/muster) — Run AI agent CLIs in tabs, each a real terminal with its own directory and git… <sub>6&nbsp;pushes in 14&nbsp;days</sub>
 
 ## 📥 Packages people install
 
-| Package                                                                      | What it is                                                                                 | Installs / month |
-| ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ---------------- |
-| [`react-json-formatter`](https://www.npmjs.com/package/react-json-formatter) | Formatting json data to JSX of React                                                       | 46,307           |
-| [`lorem-ipsum-tc`](https://www.npmjs.com/package/lorem-ipsum-tc)             | Tool for creating Traditional Chinese lorem ipsum                                          | 163              |
-| [`condition-switch`](https://www.npmjs.com/package/condition-switch)         | A powerful and flexible TypeScript utility for writing clean, declarative, and expressive… | 105              |
+| Package                                                                      | What it is                                        | Installs / month |
+| ---------------------------------------------------------------------------- | ------------------------------------------------- | ---------------- |
+| [`react-json-formatter`](https://www.npmjs.com/package/react-json-formatter) | Formatting json data to JSX of React              | 50,610           |
+| [`lorem-ipsum-tc`](https://www.npmjs.com/package/lorem-ipsum-tc)             | Tool for creating Traditional Chinese lorem ipsum | 152              |
 
-<sub>…and 7 smaller packages</sub>
+<sub>…and 8 smaller packages</sub>
 
 ## 📦 Featured projects
 
 | Project                                                                                                                                                               | What it does                                  | Installs |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | -------- |
-| [**react-form-maker**](https://github.com/ronny1020/react-form-maker)<br><sub>⭐&nbsp;2 · JavaScript · [v0.4.0](https://www.npmjs.com/package/react-form-maker)</sub> | NPM React tool to make a React form by object | 68/mo    |
+| [**condition-switch**](https://github.com/ronny1020/condition-switch)<br><sub>⭐&nbsp;5 · TypeScript · [v0.1.2](https://www.npmjs.com/package/condition-switch)</sub> | A condition switch library for js/ts          | 88/mo    |
+| [**react-form-maker**](https://github.com/ronny1020/react-form-maker)<br><sub>⭐&nbsp;2 · JavaScript · [v0.4.0](https://www.npmjs.com/package/react-form-maker)</sub> | NPM React tool to make a React form by object | 64/mo    |
 | [**nekoChannelLineBot**](https://github.com/ronny1020/nekoChannelLineBot)<br><sub>⭐&nbsp;1 · TypeScript</sub>                                                        | —                                             | —        |
 | [**podcast-player-demo**](https://github.com/ronny1020/podcast-player-demo)<br><sub>⭐&nbsp;1 · Vue</sub>                                                             | —                                             | —        |
-| [**receipt-management-demo**](https://github.com/ronny1020/receipt-management-demo)<br><sub>⭐&nbsp;1 · Vue</sub>                                                     | —                                             | —        |
 
 ## 🏷️ Latest releases
 
-- [**muster** v0.9.1](https://github.com/ronny1020/muster/releases/tag/v0.9.1) <sub>Nov&nbsp;19,&nbsp;2026</sub>
+- [**muster** v0.9.2](https://github.com/ronny1020/muster/releases/tag/v0.9.2) <sub>Dec&nbsp;1,&nbsp;2026</sub>
 - [**channel-state** v0.1.0](https://github.com/ronny1020/channel-state/releases/tag/v0.1.0) <sub>Jun&nbsp;28,&nbsp;2026</sub>
 
 ## 🤝 Upstream contributions
 
 7 pull requests merged into repositories I do not own:
 
-- **[TanStack/query](https://github.com/TanStack/query)** ⭐&nbsp;50,732<br> [docs(query-react): Update links in useQuery documentation](https://github.com/TanStack/query/pull/11006) <sub>merged Aug&nbsp;17,&nbsp;2026</sub>
+- **[TanStack/query](https://github.com/TanStack/query)** ⭐&nbsp;50,778<br> [docs(query-react): Update links in useQuery documentation](https://github.com/TanStack/query/pull/11006) <sub>merged Aug&nbsp;17,&nbsp;2026</sub>
 - **[logicspark/awesome-vitepress-v1](https://github.com/logicspark/awesome-vitepress-v1)** ⭐&nbsp;198<br> [feat(docs): add `travel-guide-tw.github.io/` blog](https://github.com/logicspark/awesome-vitepress-v1/pull/15) <sub>merged Apr&nbsp;6,&nbsp;2025</sub>
 - **[cypress-io/cypress-documentation](https://github.com/cypress-io/cypress-documentation)** ⭐&nbsp;1,049<br> [docs(selectFile): readFile & fixture should use `null` instead of `{ encoding: null }`](https://github.com/cypress-io/cypress-documentation/pull/5563) <sub>merged Nov&nbsp;17,&nbsp;2023</sub>
-- **[pixijs/pixijs](https://github.com/pixijs/pixijs)** ⭐&nbsp;48,965<br> [fix(application): prevent reading property of null if the application is destroyed](https://github.com/pixijs/pixijs/pull/9514) <sub>merged Jul&nbsp;6,&nbsp;2023</sub>
-- **[react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form)** ⭐&nbsp;44,926<br> [fix(path): keys of `Date | FileList | File` shouldn't be add to the `PathImpl`](https://github.com/react-hook-form/react-hook-form/pull/8804) <sub>merged Aug&nbsp;8,&nbsp;2022</sub>
+- **[pixijs/pixijs](https://github.com/pixijs/pixijs)** ⭐&nbsp;48,982<br> [fix(application): prevent reading property of null if the application is destroyed](https://github.com/pixijs/pixijs/pull/9514) <sub>merged Jul&nbsp;6,&nbsp;2023</sub>
+- **[react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form)** ⭐&nbsp;44,928<br> [fix(path): keys of `Date | FileList | File` shouldn't be add to the `PathImpl`](https://github.com/react-hook-form/react-hook-form/pull/8804) <sub>merged Aug&nbsp;8,&nbsp;2022</sub>
 - **[visgl/loaders.gl](https://github.com/visgl/loaders.gl)** ⭐&nbsp;863<br> [docs(pcd): fix pcd-loader example `PCDloader` spell](https://github.com/visgl/loaders.gl/pull/2226) <sub>merged Aug&nbsp;1,&nbsp;2022</sub>
 
 ## 🐛 Bugs I reported that got fixed
@@ -80,7 +79,7 @@
 Issues I opened in other people's projects that the maintainers labelled a bug and then fixed.
 
 - **[francoismassart/eslint-plugin-tailwindcss](https://github.com/francoismassart/eslint-plugin-tailwindcss)** ⭐&nbsp;2,072<br> [The `font-mono` is considered not a tailwind class with the `fontFamily` setting without mono setting in tailwind.config.js.](https://github.com/francoismassart/eslint-plugin-tailwindcss/issues/249) <sub>fixed Jun&nbsp;19,&nbsp;2023</sub>
-- **[vuepress-theme-hope/vuepress-theme-hope](https://github.com/vuepress-theme-hope/vuepress-theme-hope)** ⭐&nbsp;2,540<br> [`vuepress-plugin-comment2` get '@internal/pagesData' imported error during build](https://github.com/vuepress-theme-hope/vuepress-theme-hope/issues/2899) <sub>fixed Mar&nbsp;15,&nbsp;2023</sub>
+- **[vuepress-theme-hope/vuepress-theme-hope](https://github.com/vuepress-theme-hope/vuepress-theme-hope)** ⭐&nbsp;2,539<br> [`vuepress-plugin-comment2` get '@internal/pagesData' imported error during build](https://github.com/vuepress-theme-hope/vuepress-theme-hope/issues/2899) <sub>fixed Mar&nbsp;15,&nbsp;2023</sub>
 - **[francoismassart/eslint-plugin-tailwindcss](https://github.com/francoismassart/eslint-plugin-tailwindcss)** ⭐&nbsp;2,072<br> [It takes a lot of time to execute, especially `tailwindcss/classnames-order `](https://github.com/francoismassart/eslint-plugin-tailwindcss/issues/136) <sub>fixed Jun&nbsp;9,&nbsp;2022</sub>
 - **[vuejs/eslint-plugin-vue](https://github.com/vuejs/eslint-plugin-vue)** ⭐&nbsp;4,586<br> [rule "vue/no-unused-properties" on <script setup> api component use prop from api defineProps in api computed ](https://github.com/vuejs/eslint-plugin-vue/issues/1643) <sub>fixed Oct&nbsp;5,&nbsp;2021</sub>
 
@@ -92,12 +91,12 @@ I have written 484 of the 535 human commits in it, across 124 merged pull reques
 
 ## 🚀 Recently pushed
 
-| Repository                                                                                                                             | What it does                                                                               |
-| -------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| [**ai-agent-press**](https://github.com/ronny1020/ai-agent-press)<br><sub>TypeScript · pushed Sep&nbsp;5,&nbsp;2026</sub>              | Beautiful, automated AI Agent documentation portal generator. Organize rules, skills, and… |
-| [**twinlink**](https://github.com/ronny1020/twinlink)<br><sub>TypeScript · pushed Jul&nbsp;11,&nbsp;2026</sub>                         | A lightweight toolkit for creating direct 1-on-1 browser-to-browser connections using…     |
-| [**condition-switch**](https://github.com/ronny1020/condition-switch)<br><sub>TypeScript · pushed Jun&nbsp;30,&nbsp;2026</sub>         | A condition switch library for js/ts                                                       |
-| [**react-json-formatter**](https://github.com/ronny1020/react-json-formatter)<br><sub>TypeScript · pushed Feb&nbsp;27,&nbsp;2026</sub> | Formatting json data to JSX of React                                                       |
+| Repository                                                                                                                                               | What it does                                                                               |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| [**ai-agent-press**](https://github.com/ronny1020/ai-agent-press)<br><sub>TypeScript · pushed Sep&nbsp;5,&nbsp;2026</sub>                                | Beautiful, automated AI Agent documentation portal generator. Organize rules, skills, and… |
+| [**twinlink**](https://github.com/ronny1020/twinlink)<br><sub>TypeScript · pushed Jul&nbsp;11,&nbsp;2026</sub>                                           | A lightweight toolkit for creating direct 1-on-1 browser-to-browser connections using…     |
+| [**react-json-formatter**](https://github.com/ronny1020/react-json-formatter)<br><sub>TypeScript · pushed Feb&nbsp;27,&nbsp;2026</sub>                   | Formatting json data to JSX of React                                                       |
+| [**pexels-wallpaper-auto-changer**](https://github.com/ronny1020/pexels-wallpaper-auto-changer)<br><sub>TypeScript · pushed Feb&nbsp;14,&nbsp;2026</sub> | —                                                                                          |
 
 ## 🔭 Themes I keep starring
 
