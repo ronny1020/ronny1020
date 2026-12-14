@@ -27,21 +27,15 @@ import {
 } from './utils/github.ts'
 import { renderLiveBadges } from './utils/liveBadge.ts'
 import { fetchNpmPackages, fetchPackageManifests } from './utils/npm.ts'
-import {
-  fetchPackageDownloads,
-  splitPackagesByReach,
-} from './utils/npmDownloads.ts'
+import { fetchPackageDownloads } from './utils/npmDownloads.ts'
 import {
   isOwnRepo,
   isShowcase,
   pickCurrentWork,
-  pickFeaturedCandidates,
-  pickFeaturedRepos,
   pickLatestReleases,
   pickRecentRepos,
 } from './utils/repos.ts'
 import { renderSections } from './utils/sections/index.ts'
-import { fetchSiteLinks } from './utils/siteLinks.ts'
 import { fetchStackOverflowStats } from './utils/stackOverflow.ts'
 import { renderTemplate } from './utils/template.ts'
 import { fetchForecast } from './utils/weather.ts'
@@ -88,7 +82,6 @@ async function updateProfile(): Promise<void> {
   ])
 
   const ownRepos = repos.filter(isOwnRepo)
-  const candidates = pickFeaturedCandidates(repos)
   const currentWork = pickCurrentWork({ events, now: generatedAt, repos })
   const releases = pickLatestReleases({
     now: generatedAt,
@@ -118,26 +111,13 @@ async function updateProfile(): Promise<void> {
     repoPackages: [...npmPackages.values()],
   })
   const publishedPackages = await fetchPackageManifests(downloads.packageNames)
-  const featured = pickFeaturedRepos({
-    candidates,
-    listedPackages: new Set(
-      splitPackagesByReach(downloads).listed.map(({ name }) => name),
-    ),
-    npmPackages,
-    shownElsewhere: shownAbove,
-  })
-  const recent = pickRecentRepos(
-    repos,
-    new Set([...shownAbove, ...featured.map((repo) => repo.name)]),
-  )
-  const siteLinks = await fetchSiteLinks([...featured, ...recent])
+  const recent = pickRecentRepos(repos, shownAbove)
 
   const readme = renderTemplate(
     template,
     renderSections({
       currentWork,
       dependencyCounts,
-      featured,
       fixedIssues,
       generatedAt,
       maintained,
@@ -148,7 +128,6 @@ async function updateProfile(): Promise<void> {
       recent,
       releases,
       repos,
-      siteLinks,
       socialAccounts,
       stackOverflow,
       starred,

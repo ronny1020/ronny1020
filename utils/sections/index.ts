@@ -9,13 +9,11 @@ import type {
   MaintainedProject,
   NpmPackage,
   PullRequestSearch,
-  RepoLinks,
   SocialAccount,
   StackOverflowStats,
   StarredRepo,
 } from '../types.ts'
 import { renderCurrentWork } from './currentWork.ts'
-import { renderFeaturedProjects } from './featuredProjects.ts'
 import { renderFixedIssues } from './fixedIssues.ts'
 import { renderHighlights } from './highlights.ts'
 import { renderLanguages } from './languages.ts'
@@ -29,14 +27,14 @@ import { renderTechStack } from './techStack.ts'
 import { renderUpstreamPullRequests } from './upstreamPullRequests.ts'
 import { renderWeather, renderWeatherFacts } from './weather.ts'
 
-export type ProfileData = RepoLinks & {
+export type ProfileData = {
   currentWork: CurrentWork | null
   dependencyCounts: Map<string, number>
-  featured: GithubRepo[]
   fixedIssues: IssueSearch
   generatedAt: Date
   maintained: MaintainedProject
   monthlyDownloads: Map<string, number>
+  npmPackages: Map<string, NpmPackage>
   packageNames: string[]
   publishedPackages: Map<string, NpmPackage>
   recent: GithubRepo[]
@@ -70,12 +68,6 @@ export function renderSections(data: ProfileData): Record<string, string> {
 
   return {
     currentWork: renderCurrentWork(data.currentWork),
-    featured: renderFeaturedProjects({
-      monthlyDownloads: data.monthlyDownloads,
-      npmPackages: data.npmPackages,
-      repos: data.featured,
-      siteLinks: data.siteLinks,
-    }),
     fixedIssues: renderFixedIssues({
       repoStars: data.repoStars,
       search: data.fixedIssues,

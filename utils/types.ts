@@ -119,12 +119,6 @@ export type NpmManifest = Partial<NpmPackage> & {
   repository?: string | { url?: string }
 }
 
-/** npm metadata and reachable demo links, both keyed by repository name. */
-export type RepoLinks = {
-  npmPackages: Map<string, NpmPackage>
-  siteLinks: Map<string, string>
-}
-
 /** The project I pushed to most lately, and how often. */
 export type CurrentWork = { pushes: number; repo: GithubRepo }
 

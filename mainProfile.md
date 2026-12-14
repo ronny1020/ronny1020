@@ -36,10 +36,6 @@
 
 <!-- generated:packages -->
 
-## 📦 Featured projects
-
-<!-- generated:featured -->
-
 ## 🏷️ Latest releases
 
 <!-- generated:releases -->

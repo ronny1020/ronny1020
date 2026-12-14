@@ -21,7 +21,6 @@ export const REPOS_PER_PAGE = 100
 /** GitHub's own cap on public events: 300, in pages of 100. */
 export const EVENT_PAGES = 3
 export const MAX_RECENT_REPOS = 4
-export const MAX_FEATURED_REPOS = 4
 /** Below this, a package is only counted, under the packages table. */
 export const MIN_MONTHLY_INSTALLS = 100
 export const MAX_LANGUAGES = 6

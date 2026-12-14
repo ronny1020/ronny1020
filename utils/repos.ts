@@ -3,7 +3,6 @@ import {
   DAY_MS,
   EXCLUDED_REPOS,
   GITHUB_USERNAME,
-  MAX_FEATURED_REPOS,
   MAX_RECENT_REPOS,
   MAX_RELEASES,
   RELEASE_WINDOW_DAYS,
@@ -25,10 +24,6 @@ export function isOwnRepo(repo: GithubRepo): boolean {
   )
 }
 
-export function byStars(a: GithubRepo, b: GithubRepo): number {
-  return b.stargazers_count - a.stargazers_count
-}
-
 export function sumBy(
   repos: GithubRepo[],
   pick: (repo: GithubRepo) => number,
@@ -46,46 +41,6 @@ function isReleaseManifest(repo: GithubRepo): boolean {
 
 export function isShowcase(repo: GithubRepo): boolean {
   return isOwnRepo(repo) && !isReleaseManifest(repo)
-}
-
-/** Every project that could be featured, most starred first. */
-export function pickFeaturedCandidates(repos: GithubRepo[]): GithubRepo[] {
-  return repos
-    .filter((repo) => isShowcase(repo) && !repo.archived)
-    .sort(byStars)
-}
-
-/** A scoped package stands for its whole family: `@scope/core` covers `@scope/react`. */
-function packageFamily(name: string): string {
-  return name.startsWith('@') ? (name.split('/')[0] ?? name) : name
-}
-
-/** The most starred projects whose package is not already a packages-table row. */
-export function pickFeaturedRepos({
-  candidates,
-  listedPackages,
-  npmPackages,
-  shownElsewhere = new Set(),
-}: {
-  candidates: GithubRepo[]
-  listedPackages: Set<string>
-  npmPackages: Map<string, NpmPackage>
-  /** Projects another section already shows. */
-  shownElsewhere?: Set<string>
-}): GithubRepo[] {
-  const listedFamilies = new Set([...listedPackages].map(packageFamily))
-
-  return candidates
-    .filter((repo) => {
-      if (shownElsewhere.has(repo.name)) {
-        return false
-      }
-
-      const name = npmPackages.get(repo.name)?.name ?? repo.name
-
-      return !listedFamilies.has(packageFamily(name))
-    })
-    .slice(0, MAX_FEATURED_REPOS)
 }
 
 /** Newest pushes first, skipping projects another section already shows. */
