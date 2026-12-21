@@ -59,7 +59,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          git config --global user.email "ronny1020@gmail.com"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --global user.name "README-bot"
           git add README.md live-badge
           git add profile-summary-card-output/default profile-summary-card-output/github_dark
