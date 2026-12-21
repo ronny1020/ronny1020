@@ -18,10 +18,8 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v3
       - name: Setup Bun
+        # Installs the version pinned by `packageManager` in package.json.
         uses: oven-sh/setup-bun@v2
-        with:
-          # `bun lint` ships only in canary builds so far.
-          bun-version: canary
 
       - run: bun install --frozen-lockfile
         env:
